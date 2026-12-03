@@ -1,6 +1,6 @@
 import Image from 'next/image'
-import { Phone } from 'lucide-react'
 import { shop } from '@/lib/shop-data'
+import { CallMenu } from '@/components/call-menu'
 
 const links = [
   { href: '#vibhag', label: 'औषधे' },
@@ -35,14 +35,7 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
-        <a
-          href={shop.phoneHref}
-          className="flex items-center gap-2 rounded-full bg-accent px-4 py-2 font-semibold text-accent-foreground transition-opacity hover:opacity-90"
-        >
-          <Phone className="size-4" aria-hidden="true" />
-          <span className="hidden sm:inline">कॉल करा</span>
-          <span className="sr-only sm:hidden">कॉल करा</span>
-        </a>
+        <CallMenu />
       </div>
     </header>
   )
