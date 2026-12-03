@@ -3,17 +3,17 @@ import { shop } from '@/lib/shop-data'
 import { CallMenu } from '@/components/call-menu'
 
 const links = [
-  { href: '#vibhag', label: 'औषधे' },
-  { href: '#utpadane', label: 'खते' },
-  { href: '#utpadane', label: 'बियाणे' },
-  { href: '#ka-amhi', label: 'आमच्याबद्दल' },
+  { href: '/#vibhag', label: 'औषधे' },
+  { href: '/khate', label: 'खते' },
+  { href: '/#utpadane', label: 'बियाणे' },
+  { href: '/#ka-amhi', label: 'आमच्याबद्दल' },
 ]
 
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <a href="#" className="flex items-center gap-2">
+        <a href="/" className="flex items-center gap-2">
           <Image
             src="/images/kvb-logo.jpeg"
             alt="KVB लोगो - १९६६ पासून"
