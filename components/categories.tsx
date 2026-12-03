@@ -5,9 +5,9 @@ export function Categories() {
   return (
     <section id="vibhag" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 md:py-24">
       <div className="flex flex-col gap-2">
-        <h2 className="text-balance font-serif text-3xl font-bold text-primary md:text-4xl">आमचे विभाग</h2>
+        <h2 className="text-balance font-serif text-3xl font-bold text-primary md:text-4xl">आमची कृषी उत्पादने</h2>
         <p className="max-w-2xl leading-relaxed text-muted-foreground">
-          पेरणीपासून काढणीपर्यंत - तुमच्या पिकाला लागणारे सर्व काही.
+          आपल्या शेतीच्या प्रत्येक गरजेसाठी दर्जेदार खते, बियाणे आणि पीक संरक्षण उत्पादने
         </p>
       </div>
       <div className="mt-10 grid gap-6 md:grid-cols-3">
