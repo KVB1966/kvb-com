@@ -1,11 +1,12 @@
-import { Phone, Sprout } from 'lucide-react'
+import Image from 'next/image'
+import { Phone } from 'lucide-react'
 import { shop } from '@/lib/shop-data'
 
 const links = [
-  { href: '#vibhag', label: 'विभाग' },
-  { href: '#utpadane', label: 'उत्पादने' },
+  { href: '#vibhag', label: 'औषधे' },
+  { href: '#utpadane', label: 'खते' },
+  { href: '#utpadane', label: 'बियाणे' },
   { href: '#ka-amhi', label: 'आमच्याबद्दल' },
-  { href: '#samprk', label: 'संपर्क' },
 ]
 
 export function SiteHeader() {
@@ -13,15 +14,20 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <a href="#" className="flex items-center gap-2">
-          <span className="flex size-10 items-center justify-center rounded-full bg-primary text-primary-foreground">
-            <Sprout className="size-5" aria-hidden="true" />
-          </span>
-          <span className="font-serif text-xl font-bold leading-tight text-primary">{shop.name}</span>
+          <Image
+            src="/images/kvb-logo.jpeg"
+            alt="KVB लोगो - १९६६ पासून"
+            width={48}
+            height={48}
+            className="size-12 rounded-full object-contain"
+            priority
+          />
+          <span className="text-right font-serif text-xl font-bold leading-tight text-primary">{shop.name}</span>
         </a>
         <nav aria-label="मुख्य मेनू" className="hidden md:block">
           <ul className="flex items-center gap-6">
             {links.map((l) => (
-              <li key={l.href}>
+              <li key={l.label}>
                 <a href={l.href} className="font-medium text-foreground transition-colors hover:text-primary">
                   {l.label}
                 </a>
