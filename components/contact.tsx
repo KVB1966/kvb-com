@@ -34,7 +34,20 @@ export function Contact() {
             <MapPin className="size-6 shrink-0 text-accent" aria-hidden="true" />
             <div>
               <h3 className="font-serif text-lg font-bold">पत्ता</h3>
-              <p className="leading-relaxed text-primary-foreground/85">{shop.address}</p>
+              <ul className="flex flex-col gap-1">
+                {shop.branches.map((b) => (
+                  <li key={b.mapHref}>
+                    <a
+                      href={b.mapHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="leading-relaxed text-primary-foreground/85 underline underline-offset-4 hover:text-primary-foreground"
+                    >
+                      {`${b.label} - गूगल मॅपवर पहा`}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </li>
           <li className="flex gap-4">

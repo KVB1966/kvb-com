@@ -11,6 +11,10 @@ export const shop = {
   whatsappHref: 'https://wa.me/919970384934',
   address: 'मुख्य बाजारपेठ, बस स्थानकाजवळ, तालुका - ______, जिल्हा - ______, महाराष्ट्र',
   hours: 'सोमवार ते रविवार: सकाळी ८ ते रात्री ८',
+  branches: [
+    { label: 'शाखा ०१', mapHref: 'https://maps.app.goo.gl/DGReTXEQWXPQQPXQ7' },
+    { label: 'शाखा ०२', mapHref: 'https://maps.app.goo.gl/3r5GgvzSanzTV8bx9' },
+  ],
 }
 
 export type CategoryId = 'khate' | 'kitaknashak' | 'burshinashak'

@@ -1,5 +1,5 @@
-import { BadgeCheck, FlaskConical, IndianRupee, Leaf } from 'lucide-react'
-import { reasons } from '@/lib/shop-data'
+import { BadgeCheck, ExternalLink, FlaskConical, IndianRupee, Leaf, MapPin } from 'lucide-react'
+import { reasons, shop } from '@/lib/shop-data'
 
 const icons = [BadgeCheck, Leaf, IndianRupee, FlaskConical]
 
@@ -12,6 +12,31 @@ export function WhyUs() {
           <p className="leading-relaxed text-muted-foreground">
             आम्ही फक्त औषध विकत नाही - तुमच्या पिकाची समस्या समजून घेऊन योग्य उपाय सुचवतो.
           </p>
+          <div className="mt-4 flex flex-col gap-3">
+            <h3 className="font-serif text-lg font-bold text-foreground">आमच्या शाखा</h3>
+            <ul className="flex flex-col gap-3">
+              {shop.branches.map((b) => (
+                <li key={b.mapHref}>
+                  <a
+                    href={b.mapHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-3 text-card-foreground transition-colors hover:border-primary"
+                  >
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
+                      <MapPin className="size-5" aria-hidden="true" />
+                    </span>
+                    <span className="flex flex-1 flex-col">
+                      <span className="font-semibold">{b.label}</span>
+                      <span className="text-sm text-muted-foreground">गूगल मॅपवर पत्ता पहा</span>
+                    </span>
+                    <ExternalLink className="size-4 text-muted-foreground" aria-hidden="true" />
+                    <span className="sr-only">(नवीन टॅबमध्ये उघडेल)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
         <ul className="grid gap-6 sm:grid-cols-2">
           {reasons.map((r, i) => {
